@@ -1,17 +1,38 @@
-# Python – Conditional Statements
+# Python Learning & Practice
 
-## Topics Learned
+## Topics Practised
 
-Today, I learned Python Conditional Statements:
+1. **Variables**
+   - Declaring and assigning variables.
+   - Storing different types of values.
 
-- if statement
-- elif statement
-- else statement
+2. **Comments**
+   - Single-line comments
+   - Multi-line comments
 
-## What I Learned
+3. **Indentation**
+   - Understanding proper code indentation.
+   - Using indentation in Python blocks.
 
-Conditional statements help a program make decisions based on given conditions.
+4. **Type Casting**
+   - Converting one data type into another.
 
-I practised using if, elif, and else statements in Python.
+5. **Operators**
+   - Arithmetic Operators
+   - Comparison Operators
+   - Logical Operators
+   - Assignment Operators
+   - Bitwise Operators
 
-**Continuing my Python learning journey!** 🚀
+6. **Input Function**
+   - Taking user input using `input()`.
+
+7. **Conditional Statements**
+   - `if`
+   - `elif`
+   - `else`
+
+## Learning Progress
+
+Practising Python concepts through hands-on coding exercises and continuously improving my programming skills. 🚀
+
