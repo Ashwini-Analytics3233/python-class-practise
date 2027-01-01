@@ -36,7 +36,7 @@
 
 Practising Python concepts through hands-on coding exercises and continuously improving my programming skills. 🚀
 
-# Python Loops Practice 🐍
+# Python Loops Practice 
 
 This repository contains my Python practice programs on loops and loop control statements.
 
