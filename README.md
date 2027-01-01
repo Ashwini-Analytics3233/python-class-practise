@@ -36,3 +36,23 @@
 
 Practising Python concepts through hands-on coding exercises and continuously improving my programming skills. 🚀
 
+# Python Loops Practice 🐍
+
+This repository contains my Python practice programs on loops and loop control statements.
+
+## Topics Covered
+
+1. For Loop
+2. While Loop
+3. Break Statement
+4. Continue Statement
+
+## Learning Goal
+
+To understand how loops work in Python and how to control the flow of execution using break and continue statements.
+
+## Language
+- Python
+
+**Learning step by step and practicing every day!** 🚀
+
